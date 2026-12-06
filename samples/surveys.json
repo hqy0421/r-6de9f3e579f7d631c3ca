@@ -1,0 +1,105 @@
+[
+  {
+    "name": "Estuary ledger",
+    "height": 180,
+    "saddle": 13,
+    "readings": [
+      {
+        "start": 0,
+        "end": 65,
+        "before_um": 720,
+        "trial_um": 950
+      },
+      {
+        "start": 65,
+        "end": 105,
+        "before_um": 160,
+        "trial_um": 650
+      },
+      {
+        "start": 105,
+        "end": 180,
+        "before_um": 680,
+        "trial_um": 800
+      }
+    ],
+    "losses": [
+      {
+        "key": "G06",
+        "leaf": "Leaf 06",
+        "start": 45,
+        "end": 69,
+        "depth": 3
+      },
+      {
+        "key": "G19",
+        "leaf": "Leaf 19",
+        "start": 72,
+        "end": 98,
+        "depth": 5
+      },
+      {
+        "key": "G32",
+        "leaf": "Leaf 32",
+        "start": 130,
+        "end": 152,
+        "depth": 4
+      }
+    ]
+  },
+  {
+    "name": "Map room register",
+    "height": 210,
+    "saddle": 17,
+    "readings": [
+      {
+        "start": 0,
+        "end": 38,
+        "before_um": 700,
+        "trial_um": 890
+      },
+      {
+        "start": 38,
+        "end": 128,
+        "before_um": 560,
+        "trial_um": 880
+      },
+      {
+        "start": 128,
+        "end": 210,
+        "before_um": 490,
+        "trial_um": 710
+      }
+    ],
+    "losses": [
+      {
+        "key": "G03",
+        "leaf": "Leaf 03",
+        "start": 7,
+        "end": 24,
+        "depth": 6
+      },
+      {
+        "key": "G28",
+        "leaf": "Leaf 28",
+        "start": 94,
+        "end": 112,
+        "depth": 9
+      },
+      {
+        "key": "G41",
+        "leaf": "Leaf 41",
+        "start": 134,
+        "end": 156,
+        "depth": 4
+      },
+      {
+        "key": "G58",
+        "leaf": "Leaf 58",
+        "start": 174,
+        "end": 188,
+        "depth": 5
+      }
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "key": "kozo",
+    "label": "Long-grain thin guard",
+    "role": "guard",
+    "grain": "length",
+    "gauge_um": 120,
+    "long_mm": 200,
+    "cross_mm": 30,
+    "rating": "firm",
+    "reversible": true
+  },
+  {
+    "key": "strong",
+    "label": "Long-grain heavy guard",
+    "role": "guard",
+    "grain": "length",
+    "gauge_um": 420,
+    "long_mm": 220,
+    "cross_mm": 32,
+    "rating": "firm",
+    "reversible": true
+  },
+  {
+    "key": "cross",
+    "label": "Cross-grain thin guard",
+    "role": "guard",
+    "grain": "cross",
+    "gauge_um": 90,
+    "long_mm": 190,
+    "cross_mm": 26,
+    "rating": "firm",
+    "reversible": true
+  },
+  {
+    "key": "silk",
+    "label": "Light long-grain guard",
+    "role": "guard",
+    "grain": "length",
+    "gauge_um": 70,
+    "long_mm": 130,
+    "cross_mm": 28,
+    "rating": "easy",
+    "reversible": true
+  },
+  {
+    "key": "fixed",
+    "label": "Permanent long-grain guard",
+    "role": "guard",
+    "grain": "length",
+    "gauge_um": 100,
+    "long_mm": 200,
+    "cross_mm": 30,
+    "rating": "normal",
+    "reversible": false
+  },
+  {
+    "key": "tissue",
+    "label": "Removable long-grain lining",
+    "role": "lining",
+    "grain": "length",
+    "gauge_um": 180,
+    "long_mm": 240,
+    "cross_mm": 40,
+    "rating": "firm",
+    "reversible": true
+  },
+  {
+    "key": "board",
+    "label": "Permanent rigid trial lining",
+    "role": "lining",
+    "grain": "length",
+    "gauge_um": 330,
+    "long_mm": 240,
+    "cross_mm": 45,
+    "rating": "firm",
+    "reversible": false
+  }
+]
