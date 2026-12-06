@@ -15,14 +15,25 @@ With Python 3.11+ and Tk 8.6, run `python -m bookmend` from the repository. The 
 
 Spine positions run from the head to the tail in millimetres. A guard extends by the chosen lap at both ends of its measured loss and adds one lap to the missing edge depth. The bench requires a 3 mm minimum lap and a blank fully on the spine. It checks stock dimensions, grain direction, reversible rating and tension. A dry-fit band accumulates the material gauges wherever accepted blanks overlap. It passes when trial clearance covers that stack plus the tension reserve. Both the material ratings and the sizing rules are synthetic workshop rules.
 
+## Segment diagnostic pattern
+
+When a segment sits on its clearance limit, the bench plans two same-batch test stacks from an offcut pool: a **thin** group whose total gauge is strictly below the untouched `before_um` critical value and a **thick** group strictly above it, choosing the tightest reachable bracket. Every slip in a group must itself be at least as long as the segment span (default contact length `end - start` mm, boundary inclusive): a slip whose gauge suits the bracket but which is too short to contact the segment is listed as excluded and never enters a sum. If one side cannot be assembled, the achievable tier is kept and the missing side (`缺偏薄档` / `缺偏厚档`) is marked in the pane, the SVG and the HTML note.
+
+The shipped pool is `samples/remnants.json` (id, gauge in µm, length and width in mm, batch and label); the pane can load another pool JSON. Open **Diagnostic pattern** on the workshop toolbar (or **More → Segment remnant pattern**), pick the segment — clicking the spine map selects the interval under the pointer — choose the batch and contact length, run **Find bracketing groups**, then export the 1:1 SVG 排查纸样 or the HTML note. The sheet carries the segment code (e.g. `S02` for the Estuary ledger 65–105 mm interval and its 160 µm critical clearance), draws each strip at its true length with a fiber arrow and a 20 mm scale check line, and enumerates the rejected short slips.
+
+This pattern has no `Fit.ready` gate, unlike the formal cutting sheet: the segment-numbered paper pattern still exports while the formal blank is blocked by a trial conflict (for example after applying the `strong` G06 guard). The core API is `bookmend.fitting.blocks.plan_blocks` with `target_from_reading`, `load_remnants`, and `bookmend.handoff.pattern.make_pattern_svg` / `write_pattern_svg` / `pattern_report`; compatibility re-exports live in `bookmend.blocks`, `bookmend.remnants`, `bookmend.pattern`, `bookmend.fitting.*` alias modules and `bookmend.workshop.blocks.PatternPane`.
+
+For the shipped S02 segment the pool yields thin **RM-09 (55 µm, 40 mm) + RM-05 (100 µm, 41 mm) = 155 µm (−5 µm)** and thick **RM-06 (45 µm, 45 mm) + RM-01 (120 µm, 46 mm) = 165 µm (+5 µm)**. RM-11 and RM-12 total the near-critical gauges on their own (155/165 µm) but are only 28/33 mm long, so the contact-length rule excludes them together with RM-13 and RM-14.
+
 ## Public tests
 
 ```bash
 python3 -B -m unittest discover -s tests -p 'test_bench.py' -v
+python3 -B -m unittest tests.test_pattern -v
 xvfb-run -a -s '-screen 0 1280x850x24' python3 -B -m unittest discover -s tests -p 'test_desktop.py' -v
 ```
 
-The desktop test uses the real Tk widgets and supplies an isolated path for the save dialog. On a system with a desktop display, run the second Python command directly.
+The desktop test uses the real Tk widgets and supplies an isolated path for the save dialog. On a system with a desktop display, run the second Python command directly. The full suite (bench, pattern planner/document, desktop and workshop panes) runs with `xvfb-run -a -s '-screen 0 1280x850x24' python3 -B -m unittest discover -s tests -v`.
 
 ## Workshop tools
 

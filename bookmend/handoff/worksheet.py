@@ -69,3 +69,14 @@ def write_sheet(job: Job, destination: Path) -> None:
     finally:
         if temporary is not None:
             temporary.unlink(missing_ok=True)
+
+
+# Segment diagnostic paper pattern: independent of trial readiness.
+from bookmend.handoff.pattern import (  # noqa: E402,F401
+    make_job_pattern_svg,
+    make_pattern_svg,
+    pattern_report,
+    plan_job_segment,
+    write_pattern_report,
+    write_pattern_svg,
+)

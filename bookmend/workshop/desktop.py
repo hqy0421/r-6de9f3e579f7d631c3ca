@@ -14,6 +14,7 @@ from bookmend.case.handoff import ReturnBook
 from bookmend.case.materiallog import MaterialLog
 from bookmend.case.photos import PhotoBook
 from bookmend.fitting.gauges import GaugeLog
+from bookmend.workshop.blocks import PatternPane
 from bookmend.workshop.cases import CoverPane, IntakePane
 from bookmend.workshop.folder import FolderPane
 from bookmend.workshop.gauges import GaugePane
@@ -156,9 +157,16 @@ class BenchWindow(ttk.Frame):
         )
         for caption, action in buttons:
             ttk.Button(frame, text=caption, command=action).pack(side="left", padx=(0, 5))
+        self.pattern_button = ttk.Button(
+            frame, text="Diagnostic pattern", command=self._open_pattern,
+            style="Export.TButton",
+        )
+        self.pattern_button.pack(side="left", padx=(0, 5))
+        self.gap_pattern_button = self.pattern_button
         more = ttk.Menubutton(frame, text="More tools")
         listing = tk.Menu(more, tearoff=False)
         listing.add_command(label="Gauge verification", command=lambda: GaugePane(self, self.gauge_log))
+        listing.add_command(label="Segment remnant pattern", command=self._open_pattern)
         listing.add_command(label="Storage folder", command=lambda: FolderPane(self, self.fit, self.case_notes.accession))
         listing.add_command(label="Photograph envelope", command=lambda: PhotoPane(self, self.photo_book, self.case_notes))
         listing.add_command(label="Return checklist", command=lambda: ReturnPane(
@@ -404,6 +412,9 @@ class BenchWindow(ttk.Frame):
             messagebox.showerror("Cutting sheet unavailable", str(error), parent=self)
             return
         self.notice.set(f"Cutting sheet saved as {Path(filename).name}.")
+
+    def _open_pattern(self):
+        PatternPane(self)
 
 
 def main():

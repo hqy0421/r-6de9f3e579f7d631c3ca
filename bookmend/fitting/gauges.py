@@ -116,3 +116,16 @@ def check_csv(report):
                       "Accepted" if abs(row.deviation) <= report.tolerance else "Out of tolerance")
                      for row in report.measurements)
     return "\ufeff" + buffer.getvalue()
+
+
+# Same-batch remnant bracket planning for segment diagnostic patterns.
+from bookmend.fitting.blocks import (  # noqa: E402,F401
+    BlockGroup,
+    BlockPlan,
+    Remnant,
+    SegmentTarget,
+    load_remnants,
+    plan_blocks,
+    plan_test_blocks,
+    target_from_reading,
+)

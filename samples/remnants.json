@@ -1,0 +1,155 @@
+[
+  {
+    "id": "RM-01",
+    "gauge_um": 120,
+    "length_mm": 46,
+    "width_mm": 30,
+    "batch": "em-2612-a",
+    "stock": "kozo",
+    "label": "Long-grain kozo trim from G06"
+  },
+  {
+    "id": "RM-02",
+    "gauge_um": 70,
+    "length_mm": 42,
+    "width_mm": 28,
+    "batch": "em-2612-a",
+    "stock": "silk",
+    "label": "Light long-grain guard offcut"
+  },
+  {
+    "id": "RM-03",
+    "gauge_um": 180,
+    "length_mm": 54,
+    "width_mm": 40,
+    "batch": "em-2612-a",
+    "stock": "tissue",
+    "label": "Removable lining remnant"
+  },
+  {
+    "id": "RM-04",
+    "gauge_um": 90,
+    "length_mm": 44,
+    "width_mm": 26,
+    "batch": "em-2612-a",
+    "stock": "cross",
+    "label": "Cross-grain thin guard offcut"
+  },
+  {
+    "id": "RM-05",
+    "gauge_um": 100,
+    "length_mm": 41,
+    "width_mm": 30,
+    "batch": "em-2612-a",
+    "stock": "fixed",
+    "label": "Permanent long-grain guard trim"
+  },
+  {
+    "id": "RM-06",
+    "gauge_um": 45,
+    "length_mm": 45,
+    "width_mm": 24,
+    "batch": "em-2612-a",
+    "stock": "",
+    "label": "Thin clearing-sheet offcut"
+  },
+  {
+    "id": "RM-07",
+    "gauge_um": 420,
+    "length_mm": 66,
+    "width_mm": 32,
+    "batch": "em-2612-a",
+    "stock": "strong",
+    "label": "Heavy long-grain guard offcut"
+  },
+  {
+    "id": "RM-08",
+    "gauge_um": 330,
+    "length_mm": 70,
+    "width_mm": 45,
+    "batch": "em-2612-a",
+    "stock": "board",
+    "label": "Rigid trial lining remnant"
+  },
+  {
+    "id": "RM-09",
+    "gauge_um": 55,
+    "length_mm": 40,
+    "width_mm": 22,
+    "batch": "em-2612-a",
+    "stock": "",
+    "label": "Narrow strip cut exactly to contact length"
+  },
+  {
+    "id": "RM-10",
+    "gauge_um": 105,
+    "length_mm": 48,
+    "width_mm": 26,
+    "batch": "em-2612-a",
+    "stock": "",
+    "label": "Medium guard trim"
+  },
+  {
+    "id": "RM-11",
+    "gauge_um": 155,
+    "length_mm": 28,
+    "width_mm": 30,
+    "batch": "em-2612-a",
+    "stock": "",
+    "label": "Near-critical thin slip, too short to reach the segment"
+  },
+  {
+    "id": "RM-12",
+    "gauge_um": 165,
+    "length_mm": 33,
+    "width_mm": 30,
+    "batch": "em-2612-a",
+    "stock": "",
+    "label": "Near-critical thick slip, too short to reach the segment"
+  },
+  {
+    "id": "RM-13",
+    "gauge_um": 80,
+    "length_mm": 31,
+    "width_mm": 24,
+    "batch": "em-2612-a",
+    "stock": "",
+    "label": "Short trim offcut that cannot reach"
+  },
+  {
+    "id": "RM-14",
+    "gauge_um": 90,
+    "length_mm": 36,
+    "width_mm": 26,
+    "batch": "em-2612-a",
+    "stock": "cross",
+    "label": "Short cross-grain trim that cannot reach"
+  },
+  {
+    "id": "RM-15",
+    "gauge_um": 200,
+    "length_mm": 80,
+    "width_mm": 40,
+    "batch": "em-2612-a",
+    "stock": "",
+    "label": "Heavy tissue offcut"
+  },
+  {
+    "id": "RM-16",
+    "gauge_um": 260,
+    "length_mm": 95,
+    "width_mm": 42,
+    "batch": "em-2612-a",
+    "stock": "",
+    "label": "Thick lining board offcut"
+  },
+  {
+    "id": "RM-17",
+    "gauge_um": 480,
+    "length_mm": 72,
+    "width_mm": 46,
+    "batch": "em-2612-a",
+    "stock": "",
+    "label": "Board stock remnant"
+  }
+]

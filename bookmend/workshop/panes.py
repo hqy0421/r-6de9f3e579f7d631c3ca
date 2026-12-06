@@ -85,6 +85,13 @@ class Pane(tk.Toplevel):
         )
         return Path(path) if path else None
 
+    def open_file(self, extension, type_label):
+        path = filedialog.askopenfilename(
+            parent=self, defaultextension=extension,
+            filetypes=[(type_label, "*" + extension), ("All files", "*.*")],
+        )
+        return Path(path) if path else None
+
     def paint_rows(self, tree, figures):
         selected = tree.selection()
         tree.delete(*tree.get_children())

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" font-family="sans-serif" data-format="bookmend-diagnostic-pattern" data-segment="S02" data-segment-number="2" data-critical-um="160" data-survey="Estuary ledger" height="320.6mm" viewBox="0 0 210 320.6">
+  <text x="8.0" y="13.2" font-size="5.4" fill="#18332f" font-family="sans-serif" text-anchor="start" font-weight="bold" id="pattern-title">BookMend · Diagnostic clearance pattern</text>
+  <text x="8.0" y="21.37" font-size="3.5" fill="#18332f" font-family="sans-serif" text-anchor="start" id="segment-heading">排查纸样 · 段号 S02（第 2 段） · Estuary ledger · spine 65–105 mm</text>
+  <text x="8.0" y="28.2" font-size="2.8" fill="#526c66" font-family="sans-serif" text-anchor="start">Critical clearance 160 µm (untouched before-repair reading) · contact length 40 mm · same-batch pool em-2612-a ·</text>
+  <text x="8.0" y="32.68" font-size="2.8" fill="#526c66" font-family="sans-serif" text-anchor="start">build the two stacks below and probe the segment</text>
+  <line x1="68.67" y1="43.56" x2="74.67" y2="43.56" stroke="#526c66" stroke-width="0.3" />
+  <line x1="135.34" y1="43.56" x2="141.34" y2="43.56" stroke="#526c66" stroke-width="0.3" />
+  <rect x="8.0" y="37.06" width="60.67" height="13.0" rx="1.2" fill="#e2eee7" stroke="#2d6d62" stroke-width="0.4" id="clamp-thin" />
+  <text x="38.34" y="41.66" font-size="2.8" fill="#18332f" font-family="sans-serif" text-anchor="middle" font-weight="bold">偏薄 THIN</text>
+  <text x="38.34" y="46.26" font-size="2.7" fill="#18332f" font-family="sans-serif" text-anchor="middle">155 µm · -5</text>
+  <rect x="74.67" y="37.06" width="60.67" height="13.0" rx="1.2" fill="#18332f" stroke="#18332f" stroke-width="0.4" id="clamp-critical" />
+  <text x="105.0" y="41.66" font-size="2.8" fill="#ffffff" font-family="sans-serif" text-anchor="middle" font-weight="bold">临界 C · S02</text>
+  <text x="105.0" y="46.26" font-size="2.9" fill="#ffffff" font-family="sans-serif" text-anchor="middle" font-weight="bold">160 µm</text>
+  <rect x="141.34" y="37.06" width="60.67" height="13.0" rx="1.2" fill="#f4e3dc" stroke="#aa4e39" stroke-width="0.4" id="clamp-thick" />
+  <text x="171.68" y="41.66" font-size="2.8" fill="#18332f" font-family="sans-serif" text-anchor="middle" font-weight="bold">偏厚 THICK</text>
+  <text x="171.68" y="46.26" font-size="2.7" fill="#18332f" font-family="sans-serif" text-anchor="middle">165 µm · +5</text>
+  <g id="thin-block" data-side="thin" data-total-um="155" data-delta-um="-5">
+    <rect x="8.0" y="57.06" width="194.0" height="8.8" rx="1" fill="#e2eee7" stroke="#2d6d62" stroke-width="0.35" />
+    <text x="11.0" y="61.06" font-size="3.1" fill="#18332f" font-family="sans-serif" text-anchor="start" font-weight="bold">偏薄 · Thin block under critical — stack 155 µm vs 160 µm (-5 µm) · contact 40/40 mm</text>
+    <text x="8.0" y="70.57" font-size="2.7" fill="#18332f" font-family="sans-serif" text-anchor="start">RM-09 · Narrow strip cut exactly to contact length · gauge 55 µm · 40 × 22 mm · batch em-2612-a</text>
+    <g id="piece-RM-09" data-gauge-um="55" data-length-mm="40">
+      <rect x="8.0" y="74.18" width="40" height="22.0" fill="#eef4ec" stroke="#2d6d62" stroke-width="0.3" />
+      <line x1="20.7" y1="85.18" x2="44.0" y2="85.18" stroke="#2d6d62" stroke-width="0.25" />
+      <path d="M 42.0 83.88 l 2.4 1.3 l -2.4 1.3" fill="none" stroke="#2d6d62" stroke-width="0.3" />
+      <text x="10.5" y="86.18" font-size="2.8" fill="#1d4439" font-family="sans-serif" text-anchor="start">RM-09</text>
+    </g>
+    <text x="8.0" y="104.39" font-size="2.7" fill="#18332f" font-family="sans-serif" text-anchor="start">RM-05 · Permanent long-grain guard trim · gauge 100 µm · 41 × 30 mm · batch em-2612-a</text>
+    <g id="piece-RM-05" data-gauge-um="100" data-length-mm="41">
+      <rect x="8.0" y="108.0" width="41" height="30.0" fill="#eef4ec" stroke="#2d6d62" stroke-width="0.3" />
+      <line x1="20.7" y1="123.0" x2="45.0" y2="123.0" stroke="#2d6d62" stroke-width="0.25" />
+      <path d="M 43.0 121.7 l 2.4 1.3 l -2.4 1.3" fill="none" stroke="#2d6d62" stroke-width="0.3" />
+      <text x="10.5" y="124.0" font-size="2.8" fill="#1d4439" font-family="sans-serif" text-anchor="start">RM-05</text>
+    </g>
+    <text x="8.0" y="146.3" font-size="2.8" fill="#18332f" font-family="sans-serif" text-anchor="start" font-weight="bold">Stack total 155 µm = 55 + 100 · 2 slip(s) · effective block length 40 mm (shortest slip) ≥ required 40 mm — length</text>
+    <text x="8.0" y="150.78" font-size="2.8" fill="#18332f" font-family="sans-serif" text-anchor="start" font-weight="bold">contact check passed</text>
+  </g>
+  <g id="thick-block" data-side="thick" data-total-um="165" data-delta-um="5">
+    <rect x="8.0" y="156.96" width="194.0" height="8.8" rx="1" fill="#f4e3dc" stroke="#aa4e39" stroke-width="0.35" />
+    <text x="11.0" y="160.96" font-size="3.1" fill="#18332f" font-family="sans-serif" text-anchor="start" font-weight="bold">偏厚 · Thick block over critical — stack 165 µm vs 160 µm (+5 µm) · contact 45/40 mm</text>
+    <text x="8.0" y="170.47" font-size="2.7" fill="#18332f" font-family="sans-serif" text-anchor="start">RM-06 · Thin clearing-sheet offcut · gauge 45 µm · 45 × 24 mm · batch em-2612-a</text>
+    <g id="piece-RM-06" data-gauge-um="45" data-length-mm="45">
+      <rect x="8.0" y="174.08" width="45" height="24.0" fill="#eef4ec" stroke="#2d6d62" stroke-width="0.3" />
+      <line x1="20.7" y1="186.08" x2="49.0" y2="186.08" stroke="#2d6d62" stroke-width="0.25" />
+      <path d="M 47.0 184.78 l 2.4 1.3 l -2.4 1.3" fill="none" stroke="#2d6d62" stroke-width="0.3" />
+      <text x="10.5" y="187.08" font-size="2.8" fill="#1d4439" font-family="sans-serif" text-anchor="start">RM-06</text>
+    </g>
+    <text x="8.0" y="206.29" font-size="2.7" fill="#18332f" font-family="sans-serif" text-anchor="start">RM-01 · Long-grain kozo trim from G06 · gauge 120 µm · 46 × 30 mm · batch em-2612-a</text>
+    <g id="piece-RM-01" data-gauge-um="120" data-length-mm="46">
+      <rect x="8.0" y="209.9" width="46" height="30.0" fill="#eef4ec" stroke="#2d6d62" stroke-width="0.3" />
+      <line x1="20.7" y1="224.9" x2="50.0" y2="224.9" stroke="#2d6d62" stroke-width="0.25" />
+      <path d="M 48.0 223.6 l 2.4 1.3 l -2.4 1.3" fill="none" stroke="#2d6d62" stroke-width="0.3" />
+      <text x="10.5" y="225.9" font-size="2.8" fill="#1d4439" font-family="sans-serif" text-anchor="start">RM-01</text>
+    </g>
+    <text x="8.0" y="248.2" font-size="2.8" fill="#18332f" font-family="sans-serif" text-anchor="start" font-weight="bold">Stack total 165 µm = 45 + 120 · 2 slip(s) · effective block length 45 mm (shortest slip) ≥ required 40 mm — length</text>
+    <text x="8.0" y="252.68" font-size="2.8" fill="#18332f" font-family="sans-serif" text-anchor="start" font-weight="bold">contact check passed</text>
+  </g>
+  <g id="excluded-pieces">
+    <text x="8.0" y="261.4" font-size="3.1" fill="#aa4e39" font-family="sans-serif" text-anchor="start" font-weight="bold">Not counted · 厚度合适但接触不到的纸片 (gauge fits, length cannot reach — excluded from both groups)</text>
+    <text x="10.0" y="267.95" font-size="2.6" fill="#526c66" font-family="sans-serif" text-anchor="start">• RM-11 · gauge 155 µm · length 28 mm &lt; required 40 mm — RM-11 is 28 mm long but the segment needs 40 mm of contact; its</text>
+    <text x="10.0" y="272.11" font-size="2.6" fill="#526c66" font-family="sans-serif" text-anchor="start">155 µm gauge cannot reach.</text>
+    <text x="10.0" y="277.27" font-size="2.6" fill="#526c66" font-family="sans-serif" text-anchor="start">• RM-12 · gauge 165 µm · length 33 mm &lt; required 40 mm — RM-12 is 33 mm long but the segment needs 40 mm of contact; its</text>
+    <text x="10.0" y="281.43" font-size="2.6" fill="#526c66" font-family="sans-serif" text-anchor="start">165 µm gauge cannot reach.</text>
+    <text x="10.0" y="286.59" font-size="2.6" fill="#526c66" font-family="sans-serif" text-anchor="start">• RM-13 · gauge 80 µm · length 31 mm &lt; required 40 mm — RM-13 is 31 mm long but the segment needs 40 mm of contact; its 80</text>
+    <text x="10.0" y="290.75" font-size="2.6" fill="#526c66" font-family="sans-serif" text-anchor="start">µm gauge cannot reach.</text>
+    <text x="10.0" y="295.91" font-size="2.6" fill="#526c66" font-family="sans-serif" text-anchor="start">• RM-14 · gauge 90 µm · length 36 mm &lt; required 40 mm — RM-14 is 36 mm long but the segment needs 40 mm of contact; its 90</text>
+    <text x="10.0" y="300.07" font-size="2.6" fill="#526c66" font-family="sans-serif" text-anchor="start">µm gauge cannot reach.</text>
+  </g>
+  <line id="scale-line" x1="8.0" y1="308.6" x2="28" y2="308.6" stroke="#18332f" stroke-width="0.3" />
+  <line x1="8.0" x2="8.0" y1="307.6" y2="309.6" stroke="#18332f" stroke-width="0.3" />
+  <line x1="28" x2="28" y1="307.6" y2="309.6" stroke="#18332f" stroke-width="0.3" />
+  <text x="31.0" y="309.6" font-size="3.0" fill="#18332f" font-family="sans-serif" text-anchor="start">20 mm · print at actual size and check this line</text>
+  <text x="8.0" y="314.13" font-size="2.6" fill="#526c66" font-family="sans-serif" text-anchor="start">Segment S02 pattern · standalone sheet — issued even when the formal trial is blocked</text>
+</svg>
